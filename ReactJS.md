@@ -15,7 +15,7 @@
    
    - JSX
    - Refs, State, Props (picture)
-   - Life cycle of a react component (picture)
+   - Life cycle of a react component (picture, code)
    - Single component (picture, code)
    - Multiple components (picture, code)
    - User Interaction (picture, code)
