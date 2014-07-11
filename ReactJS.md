@@ -13,8 +13,12 @@
 
 ### Building Blocks
    - JSX
-   - Refs, State, Props
-   - Life cycle of a react component
+   - Refs, State, Props (picture)
+   - Life cycle of a react component (picture)
+   - Single component (picture, code)
+   - Multiple components (picture, code)
+   - User Interaction (picture, code)
+   - Sample application (picture, code)
 
 ### References
   - http://calendar.perfplanet.com/2013/diff/
