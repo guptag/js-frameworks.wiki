@@ -23,6 +23,7 @@
 
 ### References
   - http://calendar.perfplanet.com/2013/diff/
+  - http://ricostacruz.com/cheatsheets/react.html
   - http://www.slideshare.net/floydophone/react-preso-v2
   - http://davidwalsh.name/event-delegate
   - http://stackoverflow.com/questions/24415631/reactjs-syntheticevent-stoppropagation-only-works-with-react-events
