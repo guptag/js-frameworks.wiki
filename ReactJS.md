@@ -12,6 +12,7 @@
    - Sub tree Rendering
 
 ### Building Blocks
+   
    - JSX
    - Refs, State, Props (picture)
    - Life cycle of a react component (picture)
