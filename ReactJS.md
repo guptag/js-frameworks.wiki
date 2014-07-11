@@ -34,4 +34,5 @@
   - http://www.slideshare.net/borgesleonardo/high-performance-web-apps-in-om-react-and-clojurescript
   - http://slidedeck.io/ncherro/backbone-react-presentation
   - http://tech.pro/blog/2020/a-thrown-to-the-wolves-hands-on-introduction-to-react
+  - http://stackoverflow.com/questions/21285923/reactjs-two-components-communicating
   - http://webdesignporto.com/react-js-an-interactive-tutorial-to-get-started/#header?utm_source=http://webdesignporto.com/react-js-in-pure-javascript-facebook-library/
