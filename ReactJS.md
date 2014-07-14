@@ -39,3 +39,4 @@
   - http://webdesignporto.com/react-js-an-interactive-tutorial-to-get-started/#header?utm_source=http://webdesignporto.com/react-js-in-pure-javascript-facebook-library/
   - http://stackoverflow.com/questions/19956563/reactjs-get-a-component-from-anywhere-in-the-app
   - https://coderwall.com/p/jdybeq
+  - http://stackoverflow.com/questions/21132430/react-js-batching-setstate-to-ensure-only-one-dom-layout-paint
