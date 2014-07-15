@@ -41,3 +41,5 @@
   - https://coderwall.com/p/jdybeq
   - http://stackoverflow.com/questions/21132430/react-js-batching-setstate-to-ensure-only-one-dom-layout-paint
   - https://github.com/facebook/react/issues/690
+  - http://stackoverflow.com/questions/21863263/react-jsx-unique-key-prop-in-conditional-array
+  - http://stackoverflow.com/questions/22538638/how-to-have-conditional-elements-and-keep-dry-with-facebook-reacts-jsx
