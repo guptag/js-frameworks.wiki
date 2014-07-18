@@ -23,6 +23,8 @@
 
 ### References
   - http://calendar.perfplanet.com/2013/diff/
+  - http://fluentconf.com/fluent2014/public/schedule/detail/32395
+  - http://stackoverflow.com/questions/21109361/why-is-reacts-concept-of-virtual-dom-said-to-be-more-performant-than-dirty-mode
   - http://ricostacruz.com/cheatsheets/react.html
   - http://blog.whn.se/post/69621609605/writing-good-react-components
   - http://www.slideshare.net/floydophone/react-preso-v2
@@ -43,3 +45,4 @@
   - https://github.com/facebook/react/issues/690
   - http://stackoverflow.com/questions/21863263/react-jsx-unique-key-prop-in-conditional-array
   - http://stackoverflow.com/questions/22538638/how-to-have-conditional-elements-and-keep-dry-with-facebook-reacts-jsx
+  
