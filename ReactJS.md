@@ -24,6 +24,7 @@
 ### References
   - http://calendar.perfplanet.com/2013/diff/
   - http://fluentconf.com/fluent2014/public/schedule/detail/32395
+  - http://blog.reverberate.org/2014/02/react-demystified.html
   - http://stackoverflow.com/questions/21109361/why-is-reacts-concept-of-virtual-dom-said-to-be-more-performant-than-dirty-mode
   - http://ricostacruz.com/cheatsheets/react.html
   - http://blog.whn.se/post/69621609605/writing-good-react-components
