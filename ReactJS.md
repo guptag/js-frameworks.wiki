@@ -30,19 +30,24 @@
     - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
 
 #### Re-render UI whenever data changes
-      - Remember server side refreshes in the early days of web development.
+      - Remember the days of server side refreshes of web development.
       - Re-rendering the UI solves all the state management issues (but at what cost ?)
          - Virtual DOM
          - Synthetic Events 
          - Batch Rendering
+
+#### Simple React Component
+
+#### Composite React Component
+
+#### Life cycle
+
+#### Composite Keys and reconciliation of nodes
      
-### Building Blocks of React Component
-   
-   - JSX
-   - Refs, State, Props
-   - Life cycle of a react component (picture, code)
-   - Single component
-   - Multiple components
+#### Building Blocks of React Component
+     - JSX
+     - Refs, State, Props
+     
    
 ### References
   - http://calendar.perfplanet.com/2013/diff/
