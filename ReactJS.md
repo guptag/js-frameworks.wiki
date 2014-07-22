@@ -4,9 +4,9 @@
     - It is more of a library than a framework.
     - Can be used with any other framework / technology.
 
-#### Key Design Principles
-    - Templates are underpowered. Combine DOM representation and display logic.
-    - Re-render the application whenever data changes.
+#### Motivations for React
+    - Templates are underpowered. 
+    - Keeping UI in sync with ever changing state changes is a hard problem.
 
 #### What's wrong with templates ?
     - Nothing. They served the purpose of generating DOM by combining data and markup in a clean way.
@@ -16,37 +16,32 @@
         - Do not use the full power of javascript (#each, #if like constructs are limiting).
     - We can do better.
 
-#### ReactComponents
-    - Tightly couples DOM representation and display logic into one unit.
-    - Loosely couple with other components.
-    - Components are composable and reusable.
-    - Radical shift from thinking in templates and view models.
-
-#### ReactComponent screenshot
-
 #### Building user interfaces is hard. 
     - Lots of state.
     - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
     - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
 
+#### ReactComponent
+    - Combines DOM representation and display logic into one unit.
+    - React components describes UI at any point of time.
+    - Encourages loose coupling with other components.
+    - Components are composable and reusable.
+    - Radical shift from thinking in templates and view models.
+
 #### Re-render UI whenever data changes
-      - Remember the days of server side refreshes of web development.
+      - Key design decision that makes building React components simple and performant. 
       - Re-rendering the UI solves all the state management issues (but at what cost ?)
          - Virtual DOM
          - Synthetic Events 
          - Batch Rendering
 
-#### Simple React Component
+#### Simple React Component (JSX, refs, state, props)
 
 #### Composite React Component
 
-#### Life cycle
-
 #### Composite Keys and reconciliation of nodes
-     
-#### Building Blocks of React Component
-     - JSX
-     - Refs, State, Props
+
+#### Life cycle
      
    
 ### References
