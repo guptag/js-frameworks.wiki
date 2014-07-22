@@ -1,10 +1,23 @@
-### What is ReactJS and what it tries to solve
+### React - A library for creating user interfaces.
 
+### React is about V in MVC 
+    - It is more of a library than a framework
+    - Can be used with any other framework / technology
 
 ### Key Design Principles
-   - Templates are weak, use real power of javacripts
-   - Render always
+    - Templates are weak to represent DOM. 
+    - Re-render the application whenever state changes.
 
+### Why not templates ?
+    - 
+
+
+### ReactComponents
+    - Combines DOM representation and display logic into one unit.
+    - Radical shift from templates and view models.
+    - Components are reusable.
+    - Radical shift from thinking in templates and view models.
+    
 ### Architecture
    - Virtual DOM
    - Synthetic Events
