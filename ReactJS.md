@@ -21,6 +21,12 @@
     - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
     - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
 
+#### React's implementation
+      - Re-render UI whenever data changes. 
+      - Virtual DOM
+      - Synthetic Events 
+      - Batch Rendering
+
 #### ReactComponent
     - Combines DOM representation and display logic into one unit.
     - React components describes UI at any point of time.
@@ -28,21 +34,23 @@
     - Components are composable and reusable.
     - Radical shift from thinking in templates and view models.
 
-#### Re-render UI whenever data changes
-      - Key design decision that makes building React components simple and performant. 
-      - Re-rendering the UI solves all the state management issues (but at what cost ?)
-         - Virtual DOM
-         - Synthetic Events 
-         - Batch Rendering
+#### Simple React Component
 
-#### Simple React Component (JSX, refs, state, props)
+#### state vs props
+    - React components are basically state machines.
+    - Try to keep as many of your components as possible stateless. By doing this you'll isolate the state to its most logical place and minimize redundancy, making it easier to reason about your application.
+    - A common pattern is to create several stateless components that just render data, and have a stateful component above them in the hierarchy that passes its state to its children via props. The stateful component encapsulates all of the interaction logic, while the stateless components take care of rendering data in a declarative way.
+    - These things shouldn't go into state
+        - Computed values based on other state variables.
+        - Duplicated data from props. 
 
 #### Composite React Component
 
+#### Communication between components
+
 #### Composite Keys and reconciliation of nodes
 
-#### Life cycle
-     
+#### Life cycle of a React component
    
 ### References
   - http://calendar.perfplanet.com/2013/diff/
