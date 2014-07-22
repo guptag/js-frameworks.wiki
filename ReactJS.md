@@ -1,39 +1,49 @@
-### React - A library for creating user interfaces.
+#### React - A library for creating user interfaces.
 
-### React is about V in MVC 
-    - It is more of a library than a framework
-    - Can be used with any other framework / technology
+#### React is about V in MVC 
+    - It is more of a library than a framework.
+    - Can be used with any other framework / technology.
 
-### Key Design Principles
-    - Templates are weak to represent DOM. 
-    - Re-render the application whenever state changes.
+#### Key Design Principles
+    - Templates are underpowered. Combine DOM representation and display logic.
+    - Re-render the application whenever data changes.
 
-### Why not templates ?
-    - 
+#### What's wrong with templates ?
+    - Nothing. They served the purpose of generating DOM by combining data and markup in a clean way.
+    - But they are limiting:
+        - Display logic is separated into templates and view models.        
+        - Templates represents the state of the UI at the beginning. Afterwards, we are on our own.
+        - Do not use the full power of javascript (#each, #if like constructs are limiting).
+    - We can do better.
 
-
-### ReactComponents
-    - Combines DOM representation and display logic into one unit.
-    - Radical shift from templates and view models.
-    - Components are reusable.
+#### ReactComponents
+    - Tightly couples DOM representation and display logic into one unit.
+    - Loosely couple with other components.
+    - Components are composable and reusable.
     - Radical shift from thinking in templates and view models.
-    
-### Architecture
-   - Virtual DOM
-   - Synthetic Events
-   - Batch Rendering
-   - Sub tree Rendering
 
-### Building Blocks
+#### ReactComponent screenshot
+
+#### Building user interfaces is hard. 
+    - Lots of state.
+    - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
+    - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
+
+#### Re-render UI whenever data changes
+      - Remember server side refreshes in the early days of web development.
+      - Re-rendering the UI solves all the state management issues (but at what cost ?)
+         - Virtual DOM
+         - Synthetic Events 
+         - Batch Rendering
+     
+### Building Blocks of React Component
    
    - JSX
-   - Refs, State, Props (picture)
+   - Refs, State, Props
    - Life cycle of a react component (picture, code)
-   - Single component (picture, code)
-   - Multiple components (picture, code)
-   - User Interaction (picture, code)
-   - Sample application (picture, code)
-
+   - Single component
+   - Multiple components
+   
 ### References
   - http://calendar.perfplanet.com/2013/diff/
   - http://fluentconf.com/fluent2014/public/schedule/detail/32395
