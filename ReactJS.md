@@ -36,12 +36,14 @@
 #### Simple React Component
 
 #### state vs props
-    - React components are basically state machines.
-    - Try to keep as many of your components as possible stateless. By doing this you'll isolate the state to its most logical place and minimize redundancy, making it easier to reason about your application.
-    - A common pattern is to create several stateless components that just render data, and have a stateful component above them in the hierarchy that passes its state to its children via props. The stateful component encapsulates all of the interaction logic, while the stateless components take care of rendering data in a declarative way.
-    - These things shouldn't go into state
-        - Computed values based on other state variables.
-        - Duplicated data from props. 
+    - Props
+      - Props are inputs set on a components by its parent and cannot be changed within the component.
+
+    - State
+      - State is created within the component and can be changed.
+      - State should contain data that a component's event handlers may change to trigger a UI update.
+      - State shouldn't contain computed data from other variables, duplicated data from prop.
+      - Try to keep as many of your components as possible stateless. By doing this you'll isolate the state to its most logical place and minimize redundancy, making it easier to reason about your application.
 
 #### Composite React Component
 
