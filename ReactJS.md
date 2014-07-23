@@ -7,12 +7,12 @@
 #### Motivations for React
     - Templates are underpowered.
       - Templates greatly served the purpose of generating HTML by combining data and markup in a clean way. But they are limiting.
-UI and display logic is separated into templates and view models.
+      - UI and display logic is separated into templates and view models.
       - Templates represents the state of the UI at the beginning. Afterwards, we are on our own.
       - Templates do not use the full power of javascript (#each, #if like constructs are limiting).
-Building user interfaces is hard.
 
-    - Lots of state.
+    - Building user interfaces is hard.
+       - Lots of state.
        - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
        - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
 
