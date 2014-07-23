@@ -24,7 +24,11 @@
           - Whenever state changes, React recreates virtual dom and compares with the existing virtual dom. With intelligent heuristics it figures out the minimal changes needed to DOM and queues those changes for batch update.
           - React's philosophy of Re-render everytime when data changes was made possible because of the underlying virtual dom implementation.
       - Synthetic Events 
-      - Batch Rendering
+      - Diff Algorithm
+         - Level by Level
+         - Component Matching
+         - Batch Rendering
+         - Sub-tree rendering
 
 #### ReactComponent
     - Combines DOM representation and display logic into one unit.
