@@ -5,21 +5,17 @@
     - Can be used with any other framework / technology.
 
 #### Motivations for React
-    - Templates are underpowered. 
-    - Keeping UI in sync with ever changing state changes is a hard problem.
+    - Templates are underpowered.
+      - Templates greatly served the purpose of generating HTML by combining data and markup in a clean way. But they are limiting.
+UI and display logic is separated into templates and view models.
+      - Templates represents the state of the UI at the beginning. Afterwards, we are on our own.
+      - Templates do not use the full power of javascript (#each, #if like constructs are limiting).
+Building user interfaces is hard.
 
-#### What's wrong with templates ?
-    - Nothing. They served the purpose of generating DOM by combining data and markup in a clean way.
-    - But they are limiting:
-        - Display logic is separated into templates and view models.        
-        - Templates represents the state of the UI at the beginning. Afterwards, we are on our own.
-        - Do not use the full power of javascript (#each, #if like constructs are limiting).
-    - We can do better.
-
-#### Building user interfaces is hard. 
     - Lots of state.
-    - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
-    - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
+       - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
+       - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
+
 
 #### React's implementation
       - Re-render UI whenever data changes. 
