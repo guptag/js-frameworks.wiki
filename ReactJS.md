@@ -36,10 +36,10 @@
 #### Simple React Component
 
 #### state vs props
-    - Props
+    - props
       - Props are inputs set on a components by its parent and cannot be changed within the component.
 
-    - State
+    - state
       - State is created within the component and can be changed.
       - State should contain data that a component's event handlers may change to trigger a UI update.
       - State shouldn't contain computed data from other variables, duplicated data from prop.
