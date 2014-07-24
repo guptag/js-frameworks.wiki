@@ -7,7 +7,8 @@
 
 #### Motivations for React
     - Templates are underpowered.
-      - Templates greatly served the purpose of generating HTML by combining data and markup in a clean way. But they are limiting in ways.
+      - Templates greatly served the purpose of generating HTML by combining data 
+        and markup in a clean way. But they are limiting in ways.
       - Templates represent the state of the UI at the beginning. Afterwards, we are on our own.      
       - UI and display logic is separated into templates and view models.
       - Templates do not use the full power of javascript (#each, #if like constructs are limiting).
@@ -18,9 +19,16 @@
     - Building user interfaces is hard.
        - Lots of state.
        - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
-       - Keeping UI in sync with ever changing state often results in spaghetti and hard to debug code.
+       - Keeping UI in sync with ever changing state often results in spaghetti 
+         and hard to debug code.
 
-
+#### ReactComponent
+    - React approaches building user interfaces by breaking them into components.     
+    - Combines DOM representation and display logic into one unit.
+    - React components describes UI at any point of time.
+    - Encourages loose coupling with other components.
+    - Components are composable and reusable.
+    - Radical shift from thinking in templates and view models.
 #### React's implementation
       - Re-render UI whenever data changes. 
       - Virtual DOM
@@ -33,13 +41,6 @@
          - Component Matching
          - Batch Rendering
          - Sub-tree rendering
-
-#### ReactComponent
-    - Combines DOM representation and display logic into one unit.
-    - React components describes UI at any point of time.
-    - Encourages loose coupling with other components.
-    - Components are composable and reusable.
-    - Radical shift from thinking in templates and view models.
 
 #### Simple React Component
 
