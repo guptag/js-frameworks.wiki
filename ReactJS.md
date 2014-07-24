@@ -1,16 +1,20 @@
 #### React - A library for creating user interfaces.
 
 #### React is about V in MVC 
-    - It is more of a library than a framework.
+    - React is not a MVC framework. It doesn't come with controllers, router etc.
+    - React is all about Views in the application.
     - Can be used with any other framework / technology.
 
 #### Motivations for React
     - Templates are underpowered.
-      - Templates greatly served the purpose of generating HTML by combining data and markup in a clean way. But they are limiting.
+      - Templates greatly served the purpose of generating HTML by combining data and markup in a clean way. But they are limiting in ways.
+      - Templates represent the state of the UI at the beginning. Afterwards, we are on our own.      
       - UI and display logic is separated into templates and view models.
-      - Templates represents the state of the UI at the beginning. Afterwards, we are on our own.
       - Templates do not use the full power of javascript (#each, #if like constructs are limiting).
-
+    
+    - Dom mutations are slower
+      - The slowest part of the web application is dom updates.
+ 
     - Building user interfaces is hard.
        - Lots of state.
        - Random events (user actions, ajax callbacks, timer events) can change state in different timeframes.
