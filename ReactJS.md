@@ -33,8 +33,11 @@
       - Re-render UI whenever data changes. 
       - Virtual DOM
           - Javascript is super fast; dom mutations are the slowest part in the web applications.
-          - Whenever state changes, React recreates virtual dom and compares with the existing virtual dom. With intelligent heuristics it figures out the minimal changes needed to DOM and queues those changes for batch update.
-          - React's philosophy of Re-render everytime when data changes was made possible because of the underlying virtual dom implementation.
+          - Whenever state changes, React recreates virtual dom and compares with the 
+existing virtual dom. With intelligent heuristics it figures out the minimal changes needed 
+to DOM and queues those changes for batch update.
+          - React's philosophy of Re-render everytime when data changes was made 
+possible because of the underlying virtual dom implementation.
       - Synthetic Events 
       - Diff Algorithm
          - Level by Level
@@ -52,7 +55,9 @@
       - State is created within the component and can be changed.
       - State should contain data that a component's event handlers may change to trigger a UI update.
       - State shouldn't contain computed data from other variables, duplicated data from prop.
-      - Try to keep as many of your components as possible stateless. By doing this you'll isolate the state to its most logical place and minimize redundancy, making it easier to reason about your application.
+      - Try to keep as many of your components as possible stateless. 
+By doing this you'll isolate the state to its most logical place and minimize 
+redundancy, making it easier to reason about your application.
 
 #### Composite React Component
 
