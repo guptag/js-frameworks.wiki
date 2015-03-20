@@ -1,5 +1,9 @@
 ## scratch pad
 
+
+***
+
+
 ``` javascript
 angular.module('logging').constant('logging_config', {
         traceLevel: {
@@ -12,6 +16,10 @@ angular.module('logging').constant('logging_config', {
         }
     });
 ```
+
+
+***
+
 
 http://stackoverflow.com/questions/18856341/how-can-i-unregister-a-broadcast-event-to-rootscope-in-angularjs
 
