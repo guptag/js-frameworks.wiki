@@ -59,14 +59,7 @@ possible because of the underlying virtual dom implementation.
 By doing this you'll isolate the state to its most logical place and minimize 
 redundancy, making it easier to reason about your application.
 
-#### Composite React Component
-
-#### Communication between components
-
-#### Composite Keys and reconciliation of nodes
-
-#### Life cycle of a React component
-   
+  
 ### References
   - http://calendar.perfplanet.com/2013/diff/
   - http://fluentconf.com/fluent2014/public/schedule/detail/32395
