@@ -1,5 +1,5 @@
-* HTML  - Markup
-* CSS   - Styling the content
+* HTML - Markup
+* CSS - Styling the content
 * Javascript - Making the content interactive
 
 
