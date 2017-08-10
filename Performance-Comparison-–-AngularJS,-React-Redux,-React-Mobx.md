@@ -19,9 +19,9 @@
 **Replace**
 ![image](https://user-images.githubusercontent.com/1994225/29185540-5a36fc8e-7dbe-11e7-86d0-214953187665.png)
 
-![image](https://user-images.githubusercontent.com/1994225/29185595-8f550064-7dbe-11e7-9b63-b7b2fcc965b2.png)
+![image](https://user-images.githubusercontent.com/1994225/29185693-e4e85468-7dbe-11e7-91d4-cea9ed7ab139.png)
 
-![image](https://user-images.githubusercontent.com/1994225/29185636-af0402f2-7dbe-11e7-8df0-5487ea2610a6.png)
+![image](https://user-images.githubusercontent.com/1994225/29185739-0c1f4f50-7dbf-11e7-9a8d-7969704407dc.png)
 
 ### Redux
 
