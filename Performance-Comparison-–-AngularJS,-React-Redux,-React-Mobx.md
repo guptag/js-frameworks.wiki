@@ -25,7 +25,19 @@
 
 ### Redux
 
+**Initial Render**
+![image](https://user-images.githubusercontent.com/1994225/29185966-d6f6b33a-7dbf-11e7-9962-42caf79582a7.png)
+
+**Replace**
+![image](https://user-images.githubusercontent.com/1994225/29185985-eaa03870-7dbf-11e7-8514-1f77df009ac2.png)
+
+![image](https://user-images.githubusercontent.com/1994225/29186010-0608aa34-7dc0-11e7-83ff-f8c2828ded60.png)
+
+![image](https://user-images.githubusercontent.com/1994225/29186059-245f636a-7dc0-11e7-8d6a-c853df9c9475.png)
+
 ### Mobx
+
+
 
 ## Adds
 
