@@ -135,5 +135,17 @@ function todoApp(state = {}, action) {
 React-Redux library provides a Higher order React component which automatically listens for `store.subscribe(listener)` events and triggers a render. 
 
 
+## Pros
+* Redux pattern forces us to think hard on the schema of the state tree.  
+* Patterns will be consistent across the codebase (at the cost of verboseness).
+* We can easily trace/monitor how the state tree is changing as the actions are played out.
+* No magic in the framework/library. Everything is explicit and easy to debug.
+* React/Redux is very fast compared to ng1.
+
+## Choke-Points in very large apps
+* Designing the state tree.
+* Getting the right balance between Connected Components Vs Pure components would be tricky. 
+* Code would be very verbose with all the actions and state changes. One example might be that every ajax call will need to fire pending, updated, error/success states. This can quickly become cumbersome in larger apps. (may not be bad as the pattern would be the same across the app).
+* Needs lot of discipline among developers to get the architecture right.
 
  
