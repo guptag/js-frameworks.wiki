@@ -9,9 +9,9 @@
 * Updates - After adding bunch of elements, constantly make partial updates to the UI. (like presence updates, price/volume changes)
 * Delete elements.
 
-## Switching Views
+# Switching Views
 
-### AngularJS (base line)
+## AngularJS (base line)
 
 **Initial Render**
 ![image](https://user-images.githubusercontent.com/1994225/29185462-2b531024-7dbe-11e7-8152-7ba561c3b5b0.png)
@@ -23,7 +23,7 @@
 
 ![image](https://user-images.githubusercontent.com/1994225/29185739-0c1f4f50-7dbf-11e7-9a8d-7969704407dc.png)
 
-### Redux
+## Redux
 
 **Initial Render**
 ![image](https://user-images.githubusercontent.com/1994225/29185966-d6f6b33a-7dbf-11e7-9962-42caf79582a7.png)
@@ -35,7 +35,7 @@
 
 ![image](https://user-images.githubusercontent.com/1994225/29186059-245f636a-7dc0-11e7-8d6a-c853df9c9475.png)
 
-### Mobx
+## Mobx
 
 **Initial Render**
 ![image](https://user-images.githubusercontent.com/1994225/29186315-e5dacf2a-7dc0-11e7-96a3-913c0fdbd50a.png)
@@ -49,11 +49,11 @@
 
 
 
-## Adds
+# Adds
 
-## Updates
+# Updates
 
-## Deletes
+# Deletes
 
 
 # Redux
