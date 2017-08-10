@@ -150,6 +150,6 @@ React-Redux library provides a Higher order React component which automatically 
 * Getting the right balance between Connected Components Vs Pure components. 
 * New bottleneck would be "mapStateToProps".
 * Code would be very verbose with all the actions and state changes. One simple example might be that every ajax call will need to fire pending, updated, error/success states. This can quickly become cumbersome in larger apps. (may not be bad as the pattern would be the same across the app).
-* Need lot of discipline among developers to get the architecture right.
+* Need lot of discipline among developers to follow the patterns correctly.
 
  
