@@ -4,9 +4,23 @@
 
 # What do we measure
 
-* Switching Views - Scenarios where the view is rendered initially and replaced with the new set of dom elements as user interacts with the view. (like virtual scroll, paged views of long lists etc)
-* Adding elements - Add new items to the page and see how each frameworks fares as the page grows bigger and bigger (infinite scrolling scenarios that add elements but never removes the old ones).
+* Switch Views - Scenarios where the view is rendered initially and replaced with the new set of dom elements as user interacts with the view. (like virtual scroll, paged views of long lists etc)
+* Add elements - Add new items to the page and see how each frameworks fares as the page grows bigger and bigger (infinite scrolling scenarios that add elements but never removes the old ones).
 * Updates - After adding bunch of elements, constantly make partial updates to the UI. (like presence updates, price/volume changes)
-* Deleting elements
+* Delete elements.
+
+## Switching Views
+
+## Adds
+
+## Updates
+
+## Deletes
+
+
+# Redux
+
+# Mobx
+
 
  
