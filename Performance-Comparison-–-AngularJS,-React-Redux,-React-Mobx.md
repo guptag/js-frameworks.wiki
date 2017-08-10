@@ -4,10 +4,10 @@
 
 # What do we measure
 
-* Switch Views - Scenarios where the view is rendered initially and replaced with the new set of dom elements as user interacts with the view. (like virtual scroll, paged views of long lists etc)
-* Add elements - Add new items to the page and see how each frameworks fares as the page grows bigger and bigger (infinite scrolling scenarios that add elements but never removes the old ones).
-* Updates - After adding bunch of elements, constantly make partial updates to the UI. (like presence updates, price/volume changes)
-* Delete elements.
+* Switching Views - Scenarios where the initial view is rendered and then replaced with new set of dom elements as user interacts with the page. (like switching views, virtual scroll, paging through long lists etc)
+* Adding elements - Add new items to the page and see how each frameworks fares as the page grows bigger and bigger (infinite scrolling scenarios that add elements but never removes the old ones).
+* Partial Updates - After adding bunch of elements, constantly make partial updates to the UI. (like presence updates, price/volume changes)
+* Deleting elements.
 
 # Switching Views
 
@@ -48,12 +48,7 @@
 ![image](https://user-images.githubusercontent.com/1994225/29186379-2760e038-7dc1-11e7-99eb-b18ce7760948.png)
 
 
-
-# Adds
-
 # Updates
-
-# Deletes
 
 
 # Redux
