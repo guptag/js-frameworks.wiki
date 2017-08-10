@@ -133,7 +133,7 @@ function todoApp(state = {}, action) {
 ### Connected UI Components
 
 React-Redux library provides a Higher order React component which automatically listens for `store.subscribe(listener)` events and triggers a render. 
-
+![screenshot_smartselect_2017-08-10-13-01-46](https://user-images.githubusercontent.com/1994225/29189946-2a90c8ca-7dcd-11e7-8e89-8de338cdd5e5.png)
 
 ## Pros
 * Redux pattern forces us to think hard on the schema of the state tree.  
