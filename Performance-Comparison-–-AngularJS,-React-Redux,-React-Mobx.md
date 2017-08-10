@@ -11,6 +11,22 @@
 
 ## Switching Views
 
+### AngularJS (base line)
+
+**Initial Render**
+![image](https://user-images.githubusercontent.com/1994225/29185462-2b531024-7dbe-11e7-8152-7ba561c3b5b0.png)
+
+**Replace**
+![image](https://user-images.githubusercontent.com/1994225/29185540-5a36fc8e-7dbe-11e7-86d0-214953187665.png)
+
+![image](https://user-images.githubusercontent.com/1994225/29185595-8f550064-7dbe-11e7-9b63-b7b2fcc965b2.png)
+
+![image](https://user-images.githubusercontent.com/1994225/29185636-af0402f2-7dbe-11e7-8df0-5487ea2610a6.png)
+
+### Redux
+
+### Mobx
+
 ## Adds
 
 ## Updates
