@@ -168,6 +168,7 @@ class TodoList {
         return this.todos.filter(todo => !todo.finished).length;
     }
 }
+```
 
 ### Actions
 ```
@@ -206,6 +207,7 @@ autorun(function() {
         todoStore.todos.length
     );
 });
+
 ```
 
 ## Pros
