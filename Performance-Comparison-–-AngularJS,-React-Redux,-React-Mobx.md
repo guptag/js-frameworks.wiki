@@ -50,10 +50,14 @@
 
 # Updates
 
+## AngularJS
+![image](https://user-images.githubusercontent.com/1994225/29186788-4d46f386-7dc2-11e7-9ce6-04f6c6645453.png)
 
-# Redux
+## Redux
+![image](https://user-images.githubusercontent.com/1994225/29186830-7543d642-7dc2-11e7-93b6-b1dd58bc3ab2.png)
 
-# Mobx
+## Mobx
+![image](https://user-images.githubusercontent.com/1994225/29186926-d138c37c-7dc2-11e7-974a-5eafe2d22b1e.png)
 
 
  
