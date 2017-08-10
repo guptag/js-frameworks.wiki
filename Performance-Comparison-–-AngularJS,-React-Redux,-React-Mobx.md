@@ -73,8 +73,66 @@
 
 ![Flow](https://camo.githubusercontent.com/9de527b9432cc9244dc600875b46b43311918b59/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6d656469612d702e736c69642e65732f75706c6f6164732f3336343831322f696d616765732f323438343739302f415243482d5265647578322d657874656e6465642d7265616c2d6465636c657261746976652e676966)
 
-![image](https://cdn-images-1.medium.com/max/517/1*2YaEymkor_mUY1Fcaljw3Q.png)
+## Core Concepts
 
+### Single State Tree(single source of truth)
+```
+{
+  todos: [{
+    text: 'Eat food',
+    completed: true
+  }, {
+    text: 'Exercise',
+    completed: false
+  }],
+  visibilityFilter: 'SHOW_COMPLETED'
+}
+```
+
+### Actions (state is only read-only)
+```
+{ type: 'ADD_TODO', text: 'Go to swimming pool' }
+{ type: 'TOGGLE_TODO', index: 1 }
+{ type: 'SET_VISIBILITY_FILTER', filter: 'SHOW_ALL' }
+```
+
+### Reducers (pure functions that update the state in immutable way)
+```
+function visibilityFilter(state = 'SHOW_ALL', action) {
+  if (action.type === 'SET_VISIBILITY_FILTER') {
+    return action.filter
+  } else {
+    return state
+  }
+}
+
+function todos(state = [], action) {
+  switch (action.type) {
+    case 'ADD_TODO':
+      return state.concat([{ text: action.text, completed: false }])
+    case 'TOGGLE_TODO':
+      return state.map(
+        (todo, index) =>
+          action.index === index
+            ? { text: todo.text, completed: !todo.completed }
+            : todo
+      )
+    default:
+      return state
+  }
+}
+
+function todoApp(state = {}, action) {
+  return {
+    todos: todos(state.todos, action),
+    visibilityFilter: visibilityFilter(state.visibilityFilter, action)
+  }
+}
+```
+
+### Connected UI Components
+
+React-Redux library provides a Higher order React component which automatically listens for `store.subscribe(listener)` events and triggers a render. 
 
 
 
