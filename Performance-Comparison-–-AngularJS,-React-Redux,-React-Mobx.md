@@ -133,7 +133,10 @@ function todoApp(state = {}, action) {
 ### Connected UI Components
 
 React-Redux library provides a Higher order React component which automatically listens for `store.subscribe(listener)` events and triggers a render. 
-![screenshot_smartselect_2017-08-10-13-01-46](https://user-images.githubusercontent.com/1994225/29189946-2a90c8ca-7dcd-11e7-8e89-8de338cdd5e5.png)
+
+![screenshot_smartselect_2017-08-10-13-01-46](https://user-images.githubusercontent.com/1994225/29190013-70d9faea-7dcd-11e7-9c52-34ed9ac23255.png)
+
+
 
 ## Pros
 * Redux pattern forces us to think hard on the schema of the state tree.  
@@ -145,6 +148,7 @@ React-Redux library provides a Higher order React component which automatically 
 ## Choke-Points in very large apps
 * Designing the state tree.
 * Getting the right balance between Connected Components Vs Pure components would be tricky. 
+* New bottleneck would be "mapStateToProps".
 * Code would be very verbose with all the actions and state changes. One example might be that every ajax call will need to fire pending, updated, error/success states. This can quickly become cumbersome in larger apps. (may not be bad as the pattern would be the same across the app).
 * Needs lot of discipline among developers to get the architecture right.
 
