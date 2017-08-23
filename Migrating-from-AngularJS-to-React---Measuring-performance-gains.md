@@ -69,7 +69,8 @@ function todoApp(state = {}, action) {
 
 React-Redux library provides a Higher order React component which automatically listens for `store.subscribe(listener)` events and triggers a render. 
 
-![screenshot_smartselect_2017-08-10-13-01-46](https://user-images.githubusercontent.com/1994225/29190013-70d9faea-7dcd-11e7-9c52-34ed9ac23255.png)
+![image](https://user-images.githubusercontent.com/1994225/29631950-2cc872f4-87f6-11e7-9051-05342a901c80.png)
+
 
 
 ## Pros
