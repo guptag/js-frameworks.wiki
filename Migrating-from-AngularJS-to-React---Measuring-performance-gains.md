@@ -5,8 +5,8 @@
 # Redux
 
 ## How it works
+![Flow](https://user-images.githubusercontent.com/1994225/29631921-18d41186-87f6-11e7-9297-d8b4ac133c93.png)
 
-![Flow](https://camo.githubusercontent.com/9de527b9432cc9244dc600875b46b43311918b59/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6d656469612d702e736c69642e65732f75706c6f6164732f3336343831322f696d616765732f323438343739302f415243482d5265647578322d657874656e6465642d7265616c2d6465636c657261746976652e676966)
 
 ## Core Concepts
 
@@ -85,6 +85,8 @@ React-Redux library provides a Higher order React component which automatically 
 * New bottleneck would be "mapStateToProps".
 * Code would be very verbose with all the actions and state changes. One simple example might be that every ajax call will need to fire pending, updated, error/success states. This can quickly become cumbersome in larger apps. (may not be bad as the pattern would be the same across the app).
 * More towards functional programming, might seems alien to developers with Object Oriented background.
+![image](https://user-images.githubusercontent.com/1994225/29631866-e760ac36-87f5-11e7-97c2-5d7cadb10101.png)
+
 
  
 ***
